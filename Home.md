@@ -3,8 +3,8 @@
 Follow the programming instruction on page 8 of the [Quick Start Guide](https://kinesis-ergo.com/wp-content/uploads/Advantage360-Professional-QSG-v8-25-22.pdf) to flash the firmware.
 
 ### briefly
-1. Navigate to: https://nickcoutsos.github.io/keymap-editor/
-1. Extract the firmwares from the downloaded archive.
+1. Navigate to: https://nickcoutsos.github.io/keymap-editor/, choose V3 branch
+1. Extract the firmwares from the downloaded archive (firmware clique)
 1. Connect the left side keyboard to USB.
 1. Enter bootloader mode: 
    * Press Mod+macro1 OR quick click reset buton twice to put the left side into bootloader mode; 
